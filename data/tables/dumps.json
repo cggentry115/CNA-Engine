@@ -1,0 +1,39 @@
+{
+  "id": "dumps",
+  "verified": false,
+  "sourceNote": "Capacity [54.12] PNG, demolition [54.17] PNG plus errata, blow procedure [54.14], construction [24.9], captured stores 50% [51.16], captured ammo one-third rounded up [50.16], recaptured ammo one-third [50.16], and fuel usable by either player [49.19] are verified. Captured or recaptured water and fuel fractions are not printed as percentages, so those two capture fields stay unverified and the engine keeps the remaining points rather than inventing a loss rate.",
+  "capacity": {
+    "major_city": { "ammo": null, "fuel": null, "stores": null, "water": null },
+    "village": { "ammo": 2500, "fuel": 8000, "stores": 3000, "water": 1000 },
+    "other": { "ammo": 1500, "fuel": 5000, "stores": 1000, "water": 1000 },
+    "non_dump": { "ammo": 50, "fuel": 0, "stores": 50, "water": 0 }
+  },
+  "constructCp": 3,
+  "constructStores": 20,
+  "blowCpaNumerator": 1,
+  "blowCpaDenominator": 3,
+  "blowMaxExtraThirds": 2,
+  "demolitionPercentByModifiedDie": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 10,
+    "2": 20,
+    "3": 33,
+    "4": 50,
+    "5": 75,
+    "6": 100,
+    "7": 100,
+    "8": 100
+  },
+  "capturedStoresUsableFraction": 0.5,
+  "capturedAmmoUsableNumerator": 1,
+  "capturedAmmoUsableDenominator": 3,
+  "recapturedAmmoUsableNumerator": 1,
+  "recapturedAmmoUsableDenominator": 3,
+  "capturedFuelUsableFraction": 1,
+  "capturedWaterUsableFraction": 1,
+  "capturedFuelVerified": false,
+  "capturedWaterVerified": false,
+  "gunUnitsMayBlow": false
+}

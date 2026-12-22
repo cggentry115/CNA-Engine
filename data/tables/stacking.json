@@ -1,0 +1,19 @@
+{
+  "id": "stacking",
+  "verified": true,
+  "sourceNote": "Verified from Unit Basic Stacking Point Values [9.4] and rules text [9.12], [9.13], [9.24], [9.25], [9.29], [9.31], [9.32]. Standard brigade and battle group stacking is 2. Super brigade stacking is 3. Convoy truck points stack 1/2 per 5 or fraction, only for Road/Track CP applicability.",
+  "defaultUnitStacking": {
+    "company": 0,
+    "battalion": 1,
+    "brigade": 2,
+    "superBrigade": 3,
+    "battleGroup": 2,
+    "division": 5,
+    "hq": 0,
+    "truck": 0
+  },
+  "convoyTruckPointsPerFive": 0.5,
+  "replacementPointsPerFive": 1,
+  "trucksIgnoreCombatStacking": true,
+  "enforceAtEndOfMovement": true
+}

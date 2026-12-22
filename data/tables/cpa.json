@@ -1,0 +1,22 @@
+{
+  "id": "cpa",
+  "verified": true,
+  "sourceNote": "Verified from Capability Point Expenditure Summary [6.3] and rules text [11.21]-[11.23], [52.13], [6.21], [8.16], [8.17], [8.65], [8.66]. Load/unload is 0 during an Organization Phase and 2 otherwise. Draw water is 0 during Organization and 1 otherwise. Breaking contact costs 2 CP. An engaged unit spends 4 CP to break off before moving.",
+  "costs": {
+    "drawWater": 1,
+    "drawWaterOrganization": 0,
+    "phasingCombat": 5,
+    "nonPhasingCombat": 3,
+    "probe": 2,
+    "loadOrUnload": 2,
+    "loadOrUnloadOrganization": 0,
+    "breakContact": 2,
+    "disengage": 4,
+    "attachAssigned": 1,
+    "attachUnassigned": 2,
+    "absorbReplacement": 1
+  },
+  "disorganizationPerCpOverCpa": 1,
+  "mayVoluntarilyExceedCpa": true,
+  "nonMotorizedVoluntaryCpaPercent": 150
+}

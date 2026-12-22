@@ -1,0 +1,31 @@
+{
+  "id": "consumption",
+  "verified": false,
+  "sourceNote": "Stores [51.11]/[51.13]/[51.23], water [52.41]/[52.42]/[29.35], fuel groups and truck/recce rate [49.13]/[49.19], and logistics-played ammo rates [50.2] are verified. Remaining unverified: defaultConsumptionPerToePerCpGroup, which is not a single official number; fuel rates are printed per unit on the characteristics charts.",
+  "stores": {
+    "perToePerGameTurn": 4,
+    "hqOrEngineerPerGameTurn": 1,
+    "halfRationPerToe": 2
+  },
+  "water": {
+    "infantryBattalionPerOpStage": 1,
+    "vehicleToeIfSpentCpa": 1,
+    "truckPointIfSpentCpa": 1,
+    "hotWeatherMultiplier": 2
+  },
+  "fuel": {
+    "defaultConsumptionPerToePerCpGroup": 2,
+    "truckFuelPerPointPerCpGroup": 1,
+    "recceFuelPerToePerCpGroup": 1
+  },
+  "ammo": {
+    "barragePerToe": 4,
+    "antiArmorPerToe": 3,
+    "closeAssaultArmorGunMgHvyPerToe": 2,
+    "closeAssaultInfPerToe": 1,
+    "infantryAmmoPerToe": 1,
+    "antiAirPerToe": 2,
+    "barrageStoresOrAmmoPerRawPoint": 0.1,
+    "closeAssaultAmmoPerToe": 1
+  }
+}

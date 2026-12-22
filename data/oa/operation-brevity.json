@@ -1,0 +1,219 @@
+{
+  "id": "operation-brevity-oa",
+  "verified": false,
+  "sourceNote": "Organization at Arrival (OA) check against the 1979 SPI scan OCR in cna_archive_djvu.txt. CNA calls these Organization at Arrival Charts [4.45], not Order of Appearance. Import only OA lines whose unit name, abbreviation, ID code, TOE, and arrival token are readable together. Characteristics charts in the same OCR are too noisy to join ID codes to CPA or combat ratings. No Brevity unit stats were filled from this pass.",
+  "chartName": "Organization at Arrival Chart",
+  "ruleCitations": ["[4.41]", "[4.42]", "[4.45]", "[4.46]"],
+  "units": [
+    {
+      "unitId": "cw-2rtr",
+      "brevityName": "2 RTR",
+      "oaVerified": true,
+      "statsVerified": false,
+      "oaUnitName": "2nd Royal Tank Regt",
+      "oaAbbreviation": "2RTR",
+      "oaIdCode": "Z",
+      "oaToe": "10x A13 Cruiser",
+      "oaArrives": "3/2",
+      "citation": "1979 SPI scan OCR, Unassigned Armor-Class Units OA sheet: 'b 2nd Royal Tank Regt 2RTR Z 10x A13 Cruiser 3/2'. OA columns are defined in the rules text around [4.45].",
+      "note": "OA mapping is readable. CPA and combat ratings stay unverified because the Commonwealth Unit Characteristics Chart OCR for ID Z is not readable. Campaign arrival 3/2 is not an Operation Brevity setup instruction."
+    },
+    {
+      "unitId": "cw-4rtr",
+      "brevityName": "4 RTR",
+      "oaVerified": false,
+      "statsVerified": false,
+      "oaUnitName": "4th Royal Tank Regt",
+      "oaAbbreviation": "4RTR",
+      "oaIdCode": null,
+      "oaToe": null,
+      "oaArrives": null,
+      "citation": "1979 SPI scan OCR, Unassigned Armor-Class Units OA sheet: 'c 4th Royal Tank Regt 4RTR g 10x Matilda a 2/29'.",
+      "note": "The line names 4 RTR and appears to show ID g, 10x Matilda, and arrival 2/29, but an extra 'a' sits between the TOE and the arrival token. That extra token makes the mapping ambiguous, so no OA values were imported."
+    },
+    {
+      "unitId": "cw-8fa",
+      "brevityName": "8 FA",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, Unassigned Artillery Units OA sheet: '8th Field Artillery Regt 8 Fid x 6 x 25-pounder D'.",
+      "note": "The OA line for 8th Field Artillery Regt is readable, but Operation Brevity names the unit 8 FA. The crosswalk from 8 FA to 8 Fld was not treated as verified."
+    },
+    {
+      "unitId": "cw-3rha",
+      "brevityName": "3 RHA",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 7th Armored Division OA sheet: '3 RHA aa —« 6 X 2-pounders'.",
+      "note": "OCR noise around the ID code and TOE. Left unverified."
+    },
+    {
+      "unitId": "cw-4rha",
+      "brevityName": "4 RHA",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 7th Armored Division OA sheet: '4 RHA 6 18/25-pounder'.",
+      "note": "The token '6' is not a reliable ID code. Left unverified."
+    },
+    {
+      "unitId": "cw-11hus",
+      "brevityName": "11 Hus",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 7th Armored Division OA sheet: '11 Hus ll U@6 TOE'.",
+      "note": "ID code and understrength TOE are incomplete. Left unverified."
+    },
+    {
+      "unitId": "cw-2rflbde",
+      "brevityName": "2 Rfl Bde",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 7th Armored Division OA sheet lists '2 RflBde' with no readable ID code or TOE on that line.",
+      "note": "Name only. Left unverified."
+    },
+    {
+      "unitId": "cw-1durlt",
+      "brevityName": "1 Dur Lt",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 70th Infantry Division OA sheet: 'ist Durham Light Inf 1 Dur Lt M N — : oD'.",
+      "note": "Arrival and punctuation are garbled. Left unverified."
+    },
+    {
+      "unitId": "cw-3cldgds",
+      "brevityName": "3 Cld Gds",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, Unassigned British Infantry sheet lists '3rd Coldstream Guards' with no ID code or TOE on the same line.",
+      "note": "Incomplete OA row. Left unverified."
+    },
+    {
+      "unitId": "cw-2sctgds",
+      "brevityName": "2 Sct Gds",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, Unassigned British Infantry sheet lists '2nd Scots Guards ee' with no ID code or TOE.",
+      "note": "Incomplete OA row. Left unverified."
+    },
+    {
+      "unitId": "cw-6auscav",
+      "brevityName": "6 Aus Cav",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 6th Australian Division OA sheet: '6th Aus Div Cavalry Rest 6 AusCav I N ; : B)'.",
+      "note": "Arrival token is garbled. Left unverified."
+    },
+    {
+      "unitId": "cw-7bde-hq",
+      "brevityName": "7 Bde HQ",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 7th Armored Division OA sheet headquarters lines are fragmented.",
+      "note": "No unambiguous OA row for a 7 Brigade HQ. Left unverified."
+    },
+    {
+      "unitId": "cw-22gd-hq",
+      "brevityName": "22 Gd HQ",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 22nd Guards Brigade OA prose gives Basic Morale and ID Code a for the brigade HQ, but the counter row itself is not a complete OA table line.",
+      "note": "Prose mention is not a complete OA mapping. Left unverified."
+    },
+    {
+      "unitId": "cw-23atk",
+      "brevityName": "2/3 Anti tank (Australian 9th XX)",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR mentions 2/3 Aus AT in scenario text, not as a complete OA row with ID code and TOE.",
+      "note": "No complete OA mapping. Left unverified."
+    },
+    {
+      "unitId": "ax-57arty",
+      "brevityName": "57 Arty",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 27th Brescia OA sheet: '57th rein Regt 57 “kk 6X 75/18 Gun-Howitzer, 3 x 100/17 Howitzer, 2x Heavy AA'.",
+      "note": "The unit name is garbled ('rein Regt') and the ID token is quoted. Left unverified."
+    },
+    {
+      "unitId": "ax-ii62",
+      "brevityName": "II/62 Bn",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 102nd Trento OA sheet lists '11/62 Bn “TI/62' with no readable ID code or TOE.",
+      "note": "Incomplete and noisy. Left unverified."
+    },
+    {
+      "unitId": "ax-i62",
+      "brevityName": "I/62 Bn",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR does not show a complete I/62 OA row.",
+      "note": "Left unverified."
+    },
+    {
+      "unitId": "ax-1120",
+      "brevityName": "11/20 Regt",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR does not show a complete 11/20 OA row.",
+      "note": "Left unverified."
+    },
+    {
+      "unitId": "ax-ii5pz",
+      "brevityName": "II/5 Panzer",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 5th Light Division OA sheet lists panzer battalions with broken columns. A later Gazala tank list gives II/5 Panzer TOE, which is not an OA mapping and is not the May 1941 Brevity establishment.",
+      "note": "Left unverified."
+    },
+    {
+      "unitId": "ax-3aufkl",
+      "brevityName": "3 Aufklarungs",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 5th Light Division OA sheet: '3rd Aufklarungs Ba a' with no TOE or arrival.",
+      "note": "Incomplete. Left unverified."
+    },
+    {
+      "unitId": "ax-175arty",
+      "brevityName": "1/75 Artillery",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 5th Light Division OA sheet: 'd= ‘1/75 Artillery Bn To Ags v 3x 10.5cm Med Gun 1/23'.",
+      "note": "The abbreviation and ID columns are garbled. Left unverified."
+    },
+    {
+      "unitId": "ax-33aufkl",
+      "brevityName": "33 Aufklarungs",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR names 33rd Aufklarungs in scenario text; the 15th Panzer OA sheet is fragmented.",
+      "note": "No complete OA mapping. Left unverified."
+    },
+    {
+      "unitId": "ax-15200",
+      "brevityName": "15/200",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 15th Panzer OA sheet lists '15/200' among broken columns.",
+      "note": "No readable ID code or TOE. Left unverified."
+    },
+    {
+      "unitId": "ax-i8pz",
+      "brevityName": "I/8 Panzer",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR, 15th Panzer OA sheet lists '1/8 Panzer Bn' with no readable ID code or TOE. A Gazala tank list is a different date and scenario.",
+      "note": "Left unverified."
+    },
+    {
+      "unitId": "ax-33pzjg",
+      "brevityName": "33 Panzerjaeger",
+      "oaVerified": false,
+      "statsVerified": false,
+      "citation": "1979 SPI scan OCR does not show a complete 33 Panzerjaeger OA row for the Brevity OOB.",
+      "note": "Left unverified."
+    }
+  ]
+}

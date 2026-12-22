@@ -1,0 +1,26 @@
+{
+  "id": "cna-phase4-morale-prisoners-supply",
+  "title": "CNA rule tables with chart-verified combat, morale, prisoners, wells, and dumps",
+  "verified": false,
+  "sourceNote": "Manifest stays unverified while any listed table is unverified. Chart-verified tables: terrain [8.37], cpa [6.3], stacking [9.4], trucks [54.2], weather [29.61]/[29.7], initiative [7.2], crt-barrage [12.6], crt-anti-armor [14.6], crt-close-assault [15.79], morale [17.4], prisoners [15.89], wells [52.7]/[52.8]. dumps remains unverified because captured fuel and water fractions are not printed. consumption remains unverified because default vehicle fuel rate is not a single official number. movement remains unverified because gunCpaZeroTreatedAs is not printed. evaporation, pasta, and attrition remain verified from rules text.",
+  "tables": [
+    "terrain.json",
+    "movement.json",
+    "consumption.json",
+    "evaporation.json",
+    "pasta.json",
+    "attrition.json",
+    "trucks.json",
+    "stacking.json",
+    "cpa.json",
+    "weather.json",
+    "initiative.json",
+    "crt-barrage.json",
+    "crt-anti-armor.json",
+    "crt-close-assault.json",
+    "morale.json",
+    "prisoners.json",
+    "wells.json",
+    "dumps.json"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "trucks",
+  "verified": true,
+  "sourceNote": "Verified from Truck Characteristics Chart [54.2] and convoy CPA [53.22]. Fuel consumption factor is 1 [49.13]/[54.2]. Light trucks cannot carry guns. Two light truck points motorize one infantry TOE. Capacities below are the chart Supply Points and Fuel Capacity columns.",
+  "types": {
+    "light": {
+      "cpaInf": 25,
+      "cpaGuns": null,
+      "cpaSupplies": 40,
+      "cpa": 25,
+      "convoyCpa": 40,
+      "toeInf": 0.5,
+      "toeGuns": null,
+      "toeSupplies": 1,
+      "ammoCapacity": 2,
+      "fuelCapacity": 50,
+      "storesCapacity": 6,
+      "waterCapacity": 40,
+      "fuelTankCapacity": 8,
+      "fuelFactor": 1,
+      "bar": "2L"
+    },
+    "medium": {
+      "cpaInf": 20,
+      "cpaGuns": 15,
+      "cpaSupplies": 30,
+      "cpa": 20,
+      "convoyCpa": 30,
+      "toeInf": 1,
+      "toeGuns": 1,
+      "toeSupplies": 1,
+      "ammoCapacity": 4,
+      "fuelCapacity": 120,
+      "storesCapacity": 15,
+      "waterCapacity": 100,
+      "fuelTankCapacity": 6,
+      "fuelFactor": 1,
+      "bar": "2L"
+    },
+    "heavy": {
+      "cpaInf": 20,
+      "cpaGuns": 15,
+      "cpaSupplies": 30,
+      "cpa": 20,
+      "convoyCpa": 30,
+      "toeInf": 2,
+      "toeGuns": 1,
+      "toeSupplies": 4,
+      "ammoCapacity": 8,
+      "fuelCapacity": 250,
+      "storesCapacity": 30,
+      "waterCapacity": 200,
+      "fuelTankCapacity": 6,
+      "fuelFactor": 1,
+      "bar": "2L"
+    }
+  },
+  "mixedCargoUsesLargestCapacityPool": false,
+  "loadUnloadFreeDuringSupplyDistribution": true
+}

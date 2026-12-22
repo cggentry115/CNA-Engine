@@ -1,0 +1,222 @@
+{
+  "id": "terrain",
+  "verified": true,
+  "sourceNote": "Verified from Terrain Effects Chart [8.37] plus incorporated errata: footnote 4 belongs with Major City; tracks do not cost 1 CP and instead halve terrain cost [8.37 errata]. Village/Bir/Oasis and Railroad are overlays: same as the terrain in the hex. Sea is impassable for land movement; the TEC table does not print a Sea CP row. Combat shifts: L = left (negative), R = right (positive). Desert motorized cost 4 carries footnote 3. Down-escarpment motorized +8 carries the chart asterisk. Wadi costs carry footnote 10.",
+  "hexTerrain": {
+    "clear": {
+      "nonMotCp": 2,
+      "motCp": 2,
+      "stacking": 6,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 0,
+      "breakdown": 4
+    },
+    "gravel": {
+      "nonMotCp": 2,
+      "motCp": 2,
+      "stacking": 6,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 0,
+      "breakdown": 6
+    },
+    "salt_marsh": {
+      "nonMotCp": 3,
+      "motCp": 2,
+      "stacking": 6,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 1,
+      "breakdown": 6
+    },
+    "heavy_vegetation": {
+      "nonMotCp": 3,
+      "motCp": 3,
+      "stacking": 6,
+      "barrageShift": 0,
+      "antiArmorShift": -1,
+      "closeAssaultShift": -1,
+      "breakdown": 3
+    },
+    "rough": {
+      "nonMotCp": 3,
+      "motCp": 4,
+      "stacking": 6,
+      "barrageShift": -1,
+      "antiArmorShift": -1,
+      "closeAssaultShift": -2,
+      "breakdown": 8
+    },
+    "mountain": {
+      "nonMotCp": 4,
+      "motCp": 6,
+      "stacking": 3,
+      "barrageShift": -2,
+      "antiArmorShift": -2,
+      "closeAssaultShift": -3,
+      "breakdown": 12
+    },
+    "delta": {
+      "nonMotCp": 2,
+      "motCp": 4,
+      "stacking": 6,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 0,
+      "breakdown": 2
+    },
+    "desert": {
+      "nonMotCp": 3,
+      "motCp": 4,
+      "stacking": 6,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 0,
+      "breakdown": 24,
+      "motFootnote": 3
+    },
+    "major_city": {
+      "nonMotCp": 1,
+      "motCp": 0.5,
+      "stacking": 8,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 0,
+      "breakdown": 0.5,
+      "fortificationNote": "See Fortifications"
+    },
+    "swamp": {
+      "nonMotCp": 99,
+      "motCp": 99,
+      "stacking": 6,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 0,
+      "breakdown": 0,
+      "roadOrRailOnly": true
+    },
+    "village": {
+      "overlay": true,
+      "sameAsHexTerrain": true,
+      "nonMotCp": 2,
+      "motCp": 2,
+      "stacking": 6,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 0,
+      "breakdown": 4
+    },
+    "oasis": {
+      "overlay": true,
+      "sameAsHexTerrain": true,
+      "nonMotCp": 2,
+      "motCp": 2,
+      "stacking": 6,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 0,
+      "breakdown": 4
+    },
+    "sea": {
+      "nonMotCp": 99,
+      "motCp": 99,
+      "stacking": 0,
+      "barrageShift": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": 0,
+      "breakdown": 0,
+      "impassable": true,
+      "verified": false
+    }
+  },
+  "road": {
+    "nonMotCp": 1,
+    "motCp": 0.5,
+    "stacking": 5,
+    "negatesHexsideEntry": true
+  },
+  "track": {
+    "halvesHexCost": true,
+    "stacking": 5
+  },
+  "hexside": {
+    "ridge": {
+      "nonMotCp": 2,
+      "motCp": 4,
+      "breakdown": 2,
+      "antiArmorShift": -2,
+      "closeAssaultShift": -2
+    },
+    "up_slope": {
+      "nonMotCp": 2,
+      "motCp": 4,
+      "breakdown": 2,
+      "antiArmorShift": -1,
+      "closeAssaultShift": -2
+    },
+    "down_slope": {
+      "nonMotCp": 1,
+      "motCp": 2,
+      "breakdown": 2,
+      "antiArmorShift": -1,
+      "closeAssaultShift": 1
+    },
+    "wadi": {
+      "nonMotCp": 1,
+      "motCp": 4,
+      "breakdown": 8,
+      "antiArmorShift": 0,
+      "closeAssaultShift": -1
+    },
+    "up_escarpment": {
+      "nonMotCp": 6,
+      "motCp": null,
+      "breakdown": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": -3,
+      "motProhibited": true,
+      "antiArmorProhibited": true
+    },
+    "down_escarpment": {
+      "nonMotCp": 4,
+      "motCp": 8,
+      "breakdown": 6,
+      "antiArmorShift": -2,
+      "closeAssaultShift": 1,
+      "motRequiresTrack": true
+    },
+    "major_river": {
+      "nonMotCp": 8,
+      "motCp": null,
+      "breakdown": 0,
+      "antiArmorShift": 0,
+      "closeAssaultShift": -6,
+      "motProhibited": true
+    },
+    "minor_river": {
+      "nonMotCp": 3,
+      "motCp": 6,
+      "breakdown": 1,
+      "antiArmorShift": 0,
+      "closeAssaultShift": -2
+    }
+  },
+  "fortifications": {
+    "level_one": {
+      "barrageShift": -1,
+      "antiArmorShift": -1,
+      "closeAssaultShift": -2
+    },
+    "level_two": {
+      "barrageShift": -2,
+      "antiArmorShift": -2,
+      "closeAssaultShift": -3
+    },
+    "level_three": {
+      "barrageShift": -2,
+      "antiArmorShift": -2,
+      "closeAssaultShift": -4
+    }
+  }
+}

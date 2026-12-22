@@ -1,0 +1,28 @@
+{
+  "id": "attrition",
+  "verified": true,
+  "sourceNote": "Verified from Rules_Air_and_Logistics_07-2021.pdf [51.21], [51.22], [51.23], [52.51], [52.52], [52.53], [49.4] and Rules_Land_07-2021.pdf [6.23], [6.24], [6.26]. Vehicles without water may not move or close assault offensively and defend at half raw strength. Infantry without water may not voluntarily exceed CPA, may not offensively close assault, and defend at half strength. After the first Op-Stage without water, each later consecutive dry stage costs an infantry unit 1 TOE. Stores shortage earns 1 Disorganization Point per Game-Turn. Every two consecutive Game-Turns without stores, a hex loses a progressive percentage of its total TOE, rounded to nearest; only infantry-type TOE is removed. Recon is not infantry-type, and guns and tanks are not removed. Half-ration units may not voluntarily exceed CPA. Mechanized and tank/AC/recce units may not Close Assault without fuel. Motorized infantry may dismount and assault without fuel. Artillery is not blocked. Defending tank-type units without fuel give the attacker a two-column shift (the shift field is columns in the attacker's favor). Cohesion maximum is +10; -26 or worse is Disorganized. A unit that uses no CP in an Op-Stage earns 5 RP, but this method cannot raise Cohesion above 0.",
+  "water": {
+    "vehicleWithoutWaterMayNotMove": true,
+    "vehicleWithoutWaterMayNotOffensiveAssault": true,
+    "infantryWithoutWaterMayNotExceedCpa": true,
+    "infantryWithoutWaterMayNotOffensiveAssault": true,
+    "defenseRawStrengthMultiplier": 0.5,
+    "infantryToeLossAfterConsecutiveStagesGreaterThan": 1
+  },
+  "stores": {
+    "disorganizationPointsIfShort": 1,
+    "halfRationMayNotExceedCpa": true,
+    "infantryToeLossPercentPerTwoTurns": 2
+  },
+  "fuel": {
+    "armorWithoutFuelMayNotCloseAssault": true,
+    "motorizedInfantryWithoutFuelMayNotCloseAssault": false,
+    "defendingArmorWithoutFuelColumnShift": 2
+  },
+  "cohesion": {
+    "disorganizedAtOrWorse": -26,
+    "maxCohesion": 10,
+    "restReorganizationPoints": 5
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "evaporation",
+  "verified": true,
+  "sourceNote": "Verified from Rules_Air_and_Logistics_07-2021.pdf [49.3], [52.44] and Rules_Land_07-2021.pdf [29.34], [29.35]. Per Game-Turn fuel and water (except wells, pipelines, oases, and sea convoys) lose 6% rounded down. Commonwealth rate is 9% from September 1940 through the last Game-Turn of August 1941 inclusive [49.3]. Hot weather removes an additional 5% from dumps and trucks; water/fuel in unit tanks is not counted for the hot-weather reduction [29.34]. Storage-type differences (jerry can, drum, open) are not stated in 49.3, so every on-map storage type uses the same official rate.",
+  "round": "down",
+  "appliesTo": ["fuel", "water"],
+  "exemptStorage": ["well", "pipeline", "sea_convoy", "oasis"],
+  "perGameTurn": {
+    "default": {
+      "dump": 0.06,
+      "truck": 0.06,
+      "unit_tank": 0.06,
+      "jerry_can": 0.06,
+      "drum": 0.06,
+      "open": 0.06
+    },
+    "commonwealthEarlyWar": {
+      "from": { "year": 1940, "month": 9 },
+      "through": { "year": 1941, "month": 8 },
+      "rates": {
+        "dump": 0.09,
+        "truck": 0.09,
+        "unit_tank": 0.09,
+        "jerry_can": 0.09,
+        "drum": 0.09,
+        "open": 0.09
+      }
+    }
+  },
+  "hotWeatherExtra": {
+    "dump": 0.05,
+    "truck": 0.05,
+    "unit_tank": 0,
+    "jerry_can": 0.05,
+    "drum": 0.05,
+    "open": 0.05
+  }
+}
