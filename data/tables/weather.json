@@ -1,0 +1,111 @@
+{
+  "id": "weather",
+  "verified": true,
+  "sourceNote": "Verified from Weather Table [29.61] and Foul Weather Location Table [29.7] on the Charts and Tables Weather sheet. Procedure [29.1]: initiative player rolls two dice read sequentially and uses the season row. Sandstorm or rain then uses [29.7]. Incorporated errata [29.61] corrects seasonal sequence to [29.1]; the 2021 chart already prints Fall GT 1-12/49-60/97-108, Winter 13-24/61-72/109-110, Spring 25-36/73-84, Summer 37-48/85-96. Chart footnote points to Table 29.62, but the printed location table and rules text are [29.7]. Rules [29.1] example says a summer 53 is Hot; the printed chart lists Summer 53-66 as Rain. Table values follow the chart.",
+  "dice": "2d6-sequential",
+  "seasons": {
+    "fall": {
+      "gameTurns": [
+        [
+          1,
+          12
+        ],
+        [
+          49,
+          60
+        ],
+        [
+          97,
+          108
+        ]
+      ],
+      "normal": "11-42",
+      "hot": "43-55",
+      "sandstorm": "56-64",
+      "rain": "65-66"
+    },
+    "winter": {
+      "gameTurns": [
+        [
+          13,
+          24
+        ],
+        [
+          61,
+          72
+        ],
+        [
+          109,
+          110
+        ]
+      ],
+      "normal": "11-23",
+      "hot": "24-55",
+      "sandstorm": "56-66",
+      "rain": null
+    },
+    "spring": {
+      "gameTurns": [
+        [
+          25,
+          36
+        ],
+        [
+          73,
+          84
+        ]
+      ],
+      "normal": "11-35",
+      "hot": "36-54",
+      "sandstorm": "55-61",
+      "rain": "62-66"
+    },
+    "summer": {
+      "gameTurns": [
+        [
+          37,
+          48
+        ],
+        [
+          85,
+          96
+        ]
+      ],
+      "normal": "11-52",
+      "hot": null,
+      "sandstorm": null,
+      "rain": "53-66"
+    }
+  },
+  "foulWeatherLocation": {
+    "1": [
+      "A",
+      "B"
+    ],
+    "2": [
+      "C",
+      "D"
+    ],
+    "3": [
+      "D",
+      "E"
+    ],
+    "4": [
+      "B",
+      "C"
+    ],
+    "5": [
+      "B",
+      "D"
+    ],
+    "6": [
+      "B",
+      "C",
+      "D"
+    ]
+  },
+  "locationFootnotes": {
+    "3": "A Sandstorm occurring on a Nile Delta hex is treated as Normal Weather.",
+    "sandstormCoast": "Sandstorms do not extend north of the coastal hexes."
+  }
+}

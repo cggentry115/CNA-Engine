@@ -1,0 +1,32 @@
+{
+  "id": "initiative",
+  "verified": true,
+  "sourceNote": "Verified from Initiative Ratings Chart [7.2] and procedure [7.14]: each side rolls one die and adds its Initiative Rating; ties reroll. Axis rating depends on whether Rommel or German land combat units are on the Game-Maps. Tripoli/Tunisia holding boxes on Map A are not Game-Maps for this purpose.",
+  "die": "1d6",
+  "commonwealthByGameTurn": [
+    {
+      "minGameTurn": 1,
+      "maxGameTurn": 42,
+      "rating": 3
+    },
+    {
+      "minGameTurn": 43,
+      "maxGameTurn": 90,
+      "rating": 4
+    },
+    {
+      "minGameTurn": 91,
+      "maxGameTurn": 111,
+      "rating": 5
+    }
+  ],
+  "axis": {
+    "rommelOnMaps": 6,
+    "germanCombatNoRommel": 3,
+    "noGermanCombatOrRommel": 1
+  },
+  "ratings": {
+    "commonwealth": 3,
+    "axis": 3
+  }
+}

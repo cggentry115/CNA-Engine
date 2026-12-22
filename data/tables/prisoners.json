@@ -1,0 +1,28 @@
+{
+  "id": "prisoners",
+  "verified": true,
+  "sourceNote": "Verified from Prisoners Captured Results Table [15.89] PNG and Rules_Land_07-2021.pdf [15.84d], [15.85], [15.86], [28.11]-[28.18], [28.22]-[28.24], plus Rules_Air_and_Logistics_07-2021.pdf [51.12], [51.17]. Captured percentage is of losses and is rounded up. Infantry TOE becomes Prisoner Points 1:1. Prisoner water consumption is not printed and stays unverified.",
+  "capturePercentByDie": {
+    "1": 10,
+    "2": 25,
+    "3": 33,
+    "4": 50,
+    "5": 50,
+    "6": 75
+  },
+  "infantryToeToPrisonerPoints": 1,
+  "maxPrisonersPerHex": 40,
+  "freeMoveHexesOnCapture": 3,
+  "prisonerCpa": 8,
+  "storesPerFivePrisonersPerOpStage": 1,
+  "guardStoresPerGameTurn": 2,
+  "guardsPerDetentionCamp": 1,
+  "prisonersPerGuardWhenMoving": 5,
+  "guardCpa": 10,
+  "guardAssaultOff": 0,
+  "guardAssaultDef": 1,
+  "escapeeWaterLossPercentPerDryOpStage": 10,
+  "escapeeJoinFriendlyWithinCpa": 8,
+  "prisonerWaterPerOpStage": null,
+  "prisonerWaterVerified": false
+}

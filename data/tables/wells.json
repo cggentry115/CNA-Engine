@@ -1,0 +1,16 @@
+{
+  "id": "wells",
+  "verified": true,
+  "sourceNote": "Verified from Water Availability Table [52.7] PNG, Poisoning and Sweetening Wells Table [52.8] PNG, and Rules_Air_and_Logistics_07-2021.pdf [52.11]-[52.17], [52.3], [29.53]. The [52.13] correction says the table is right: a starred yield requires a second die, and only a 1 depletes the well. Major cities and oases are unlimited and cannot be depleted or poisoned. The chart column is labelled Town; rules text uses village.",
+  "drawCp": 1,
+  "depleteOnSecondDie": 1,
+  "villageYieldByDie": { "1": 100, "2": 150, "3": 200, "4": 300, "5": 350, "6": 500 },
+  "villageDepletionCheckDice": [5, 6],
+  "birYieldByDie": { "1": 50, "2": 100, "3": 150, "4": 200, "5": 300, "6": 400 },
+  "birDepletionCheckDice": [4, 5, 6],
+  "unlimitedWells": ["oasis", "major_city"],
+  "poisonSucceedsOn": 1,
+  "poisonCp": 1,
+  "sweetenSucceedsOn": [1, 2, 3],
+  "sweetenCp": 5
+}

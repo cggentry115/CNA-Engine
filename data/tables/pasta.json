@@ -1,0 +1,11 @@
+{
+  "id": "pasta",
+  "verified": true,
+  "sourceNote": "Verified from Rules_Air_and_Logistics_07-2021.pdf [52.6]. Each Italian battalion, when it receives Stores, must also receive 1 additional Water Point. A battalion that does not receive its Pasta Point may not voluntarily exceed its CPA that Turn. Italian battalions that miss the Pasta Point and have Cohesion -10 or worse immediately become Disorganized as if they had reached -26, and regain their previous Cohesion when the Pasta Point is received. The rule names battalions only.",
+  "appliesToNationality": "italian",
+  "appliesToUnitSizes": ["battalion"],
+  "extraWaterWhenReceivingStores": 1,
+  "unmetMayNotExceedCpa": true,
+  "disorganizeIfCohesionAtOrWorse": -10,
+  "disorganizedCohesionEquivalent": -26
+}

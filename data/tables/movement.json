@@ -1,0 +1,10 @@
+{
+  "id": "movement",
+  "verified": false,
+  "sourceNote": "Partially verified. Enemy hexes are impassable [8.13]; entering an enemy ZOC stops movement [8.14]; motorized road/track stacking limit is 5 [9.33]; fuel is charged per 5 CP or fraction [49.13]; tracks halve terrain cost rather than costing 1 CP [8.37 errata]; motorized road cost is 1/2 CP [8.31]. Remaining unverified: gunCpaZeroTreatedAs. Guns with CPA 0 are emplaced and may not move; 0+ guns may be motorized [3.x / 6.17]. The numeric stand-in 10 is not printed as a replacement CPA.",
+  "zocStopsMovement": true,
+  "enemyHexImpassable": true,
+  "roadStackingAppliesToMotorized": true,
+  "fuelCpGroupSize": 5,
+  "gunCpaZeroTreatedAs": 10
+}
